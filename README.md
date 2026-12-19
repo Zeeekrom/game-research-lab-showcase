@@ -26,7 +26,7 @@ I want to make a small game on my own. One person has to cover mechanics, story,
 - **Taking games apart:** how other people's games handle mechanics, storytelling, interface and art, with one set of notes per game.
 - **Trying AI tools:** how much work they really save one person making a game.
 
-What P12 learns goes first into its sub-project, P12.1. It is a personal study and non-commercial game project (originally numbered T8 / T8.1, moved into the P series on 16 December 2026).
+What P12 learns goes first into its sub-project, P12.1. It is a personal study and non-commercial game project.
 
 ## P12.1 · Little Red: Sequel
 
@@ -41,7 +41,7 @@ A visual-novel version of the same story as my 2024 graduation project, which ha
 
 ## Status
 
-Started 13 December 2026 (moved from T8 / T8.1 to P12 / P12.1 on 16 December 2026). As of 16 December 2026:
+Started 13 December 2026. As of 16 December 2026:
 
 - Research subjects so far include the Chinese life-simulation series *Yishi Lunhui Lu* (异世轮回录). Gameplay and art-style teardowns have started; the gameplay teardown of that series is about half done (public sources covered, hands-on play just begun).
 - 11 open-source projects (AI game-development tools and story engines) were checked for licence and recent activity on 13 December, using each repository's public GitHub data.
