@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**One person learning how games are made: taking other people's games apart and trying AI tools**
+**One person learning how games are made: taking other people's games apart and trying AI tools**. **Research**: no game yet, nothing here is playable.
+
+| | |
+|---|---|
+| **Problem** | To make a small game alone I would have to cover mechanics, story, art and code, and I do not yet know how good games handle them or how much AI tools really save one person. |
+| **What I built** | A private research library with two lines: black-box teardown notes on other people's games (one set per game), and trials of AI tools. 11 open-source AI game-development and story-engine projects were checked for licence and activity. What it learns goes first into P12.1, a visual-novel version of my 2024 graduation project, still in planning. |
+| **Key choice** | Black-box study only: play, record the play and read what is public, with no unpacking of install files and no extracting anyone's data or art; nothing from the games studied is published. AI suggests and I decide: only what I confirm goes into P12.1. |
+| **Results** | No game yet: no playable prototype and 0 lines of game code as of 16 Dec 2026. What exists: 11 open-source projects checked on 13 Dec from each repository's public GitHub data, and a gameplay teardown of a two-game series about half done (public sources covered, hands-on play only reached the start of the first run). |
+| **My part, AI's part** | There is no game code yet. AI agents (Antigravity, then Claude Code) wrote the teardown notes from public sources and ran the AI image trials. I choose the questions and confirm everything that goes into P12.1; the hands-on play is my job from here on. |
+| **What went wrong, and limits** | I tried letting AI play the first game in an Android emulator; it got only as far as age 1 in the game, because every step needs a screenshot, a read and a tap, so the plan is to play, record and talk it through myself; that has not started. Limits: whether an AI-drawn character stays consistent across expressions is untested, and the hands-on part of the teardown is half done. |
+| **Tools** | Claude Code · Antigravity · Gemini (image generation) · Android emulator |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
