@@ -14,6 +14,10 @@
 | **出过的问题和局限** | 实机部分只开了个头，接下来由我自己玩、录屏、边玩边说。局限：AI 画的同一个角色换表情、换姿势能不能保持一致，还没测。 |
 | **用了什么** | Claude Code · Antigravity · Gemini（生图）· 安卓模拟器 |
 
+<a href="images/poster.zh.jpg"><img src="images/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](images/poster.en.jpg)
+
 > [!IMPORTANT]
 > **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
 >

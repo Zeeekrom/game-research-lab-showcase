@@ -14,6 +14,10 @@
 | **What went wrong, and limits** | The hands-on part has only just begun; from here on I play, record and talk it through myself. Limits: whether an AI-drawn character stays consistent across expressions is untested. |
 | **Tools** | Claude Code · Antigravity · Gemini (image generation) · Android emulator |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >
