@@ -10,7 +10,6 @@
 | **What I built** | A private research library with two lines: black-box teardown notes on other people's games (one set per game), and trials of AI tools. 11 AI game-development and story-engine projects have been checked. What it learns goes first into P12.1, a visual-novel version of my 2024 graduation project, still in planning. |
 | **Key choice** | Black-box study only: play, record the play and read what is public, with no unpacking of install files and no extracting anyone's data or art; nothing from the games studied is published. AI suggests and I decide: only what I confirm goes into P12.1. |
 | **Results** | No game yet: no playable prototype and 0 lines of game code as of 21 Dec 2026. What exists: a gameplay teardown of a two-game series about half done (public sources covered, hands-on play only reached the start of the first run), plus a second narrative game taken apart from a recording. |
-| **My part, AI's part** | There is no game code yet. AI agents (Antigravity, then Claude Code) wrote the teardown notes from public sources and ran the AI image trials. I choose the questions and confirm everything that goes into P12.1; the hands-on play is my job from here on. |
 | **What went wrong, and limits** | The hands-on part has only just begun; from here on I play, record and talk it through myself. Limits: whether an AI-drawn character stays consistent across expressions is untested. |
 | **Tools** | Claude Code · Antigravity · Gemini (image generation) · Android emulator |
 
